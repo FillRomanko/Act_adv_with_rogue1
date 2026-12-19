@@ -1,0 +1,46 @@
+# Unreal Engine outputs and local editor state
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/LocalBuilds/
+/StagedBuilds/
+
+# Plugin build caches. Keep precompiled third-party plugin binaries.
+/Plugins/**/Intermediate/
+/Plugins/**/DerivedDataCache/
+/Plugins/**/Saved/
+
+# Generated IDE projects and local preferences
+/.vs/
+/.idea/
+/.vscode/
+/*.sln
+/*.slnx
+/*.suo
+/*.VC.db
+/*.VC.opendb
+/*.code-workspace
+/*.xcodeproj/
+/*.xcworkspace/
+/*.xcconfig
+/*.opensdf
+/*.sdf
+*.vcxproj.user
+*.DotSettings.user
+
+# Local tooling
+/.claude/
+/.cache/
+/.venv/
+/compile_commands.json
+__pycache__/
+*.py[cod]
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Keep Build/ (icons and packaging files), Config/, Content/, Source/,
+# Docs/, Tools/, *.uproject and *.uplugin under version control.
